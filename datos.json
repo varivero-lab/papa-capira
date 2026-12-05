@@ -383,7 +383,15 @@
    "max": 3700,
    "medio": 3444,
    "archivo": "anex-SIPSASemanal-21nov27nov-2026.xlsx"
+  },
+  {
+   "key": "2026-11-28",
+   "end": "2026-12-04",
+   "min": 3000,
+   "max": 3700,
+   "medio": 3323,
+   "archivo": "anex-SIPSASemanal-28nov04dic-2026.xlsx"
   }
  ],
- "actualizado": "2026-11-28 21:33 UTC"
+ "actualizado": "2026-12-05 21:38 UTC"
 }
